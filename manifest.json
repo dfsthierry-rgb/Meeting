@@ -1,0 +1,22 @@
+{
+  "name": "ReuniãoIA",
+  "short_name": "ReuniãoIA",
+  "description": "Grave reuniões e gere resumos inteligentes",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://picsum.photos/id/1015/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/id/1015/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
